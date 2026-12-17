@@ -1,0 +1,194 @@
+{
+  "name": "Mago Infinito · 16 héroes · referencias de pixel art",
+  "settings": {
+    "engine": "comfy",
+    "model": "sd_xl_base_1.0.safetensors",
+    "loras": [{"name": "pixel-art-xl.safetensors", "strength_model": 1.05, "strength_clip": 1.05}],
+    "width": 768,
+    "height": 768,
+    "steps": 24,
+    "cfg": 5.5,
+    "seed": 20261201,
+    "negative": "photo, painterly, 3D render, smooth gradients, anti-aliasing, tiny texture, cropped feet, cropped gear, extra limbs, duplicate gear, second character, multi-view, sprite sheet, text, logo, watermark, landscape, floor, ground shadow, smoke, aura, projectile, spell effects, motion blur"
+  },
+  "prompts": [
+    {
+      "ID": "mage_idle_01",
+      "Titulo": "Mago",
+      "Descripcion": "Referencia de reposo · héroe de magia arcana. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A short elderly wizard with a crooked violet hat with a small gold crescent, white beard, plum robe and teal clasp, carrying one wooden staff with one turquoise orb. Three-quarter front view facing right, head and both boots visible, centered with generous margins, plain solid white background. Pose: relaxed guard, staff planted and free hand open at waist.",
+      "Movimiento": {
+        "attack": ["Draw the staff back diagonally beside the hip, orb pointing up.", "Thrust the orb end of the staff forward at chest height; step into the shot."],
+        "cast": ["Bring the free hand close to the orb while the staff stays upright.", "Sweep the free hand down and forward, staff held vertical behind the leading foot."],
+        "buff": ["Hold the staff across the chest and bow the head slightly.", "Stand tall and raise the staff upright overhead, free palm facing up."]
+      }
+    },
+    {
+      "ID": "archer_idle_01",
+      "Titulo": "Arquero elfo",
+      "Descripcion": "Referencia de reposo · héroe a distancia. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A slender elven archer with long pointed ears, forest-green short cloak, tan leather bracers, dark boots, one long wooden bow and one quiver. Three-quarter front view facing right, head and both boots visible, centered with generous margins, plain solid white background. Pose: relaxed guard, bow held low away from the torso.",
+      "Movimiento": {
+        "attack": ["Raise the longbow at chest level and draw the string back to the cheek.", "Release the string, drawing hand beside the jaw, bow arm still extended horizontally."],
+        "cast": ["Hold the bow at a steep upward angle while reaching back toward the quiver.", "Release a high-angle power shot, with the bow tilted upward and the back elbow open."],
+        "buff": ["Keep the bow low in one hand and touch the cloak clasp with the other.", "Turn the free palm up and lift the short cloak with a proud upright posture."]
+      }
+    },
+    {
+      "ID": "necro_idle_01",
+      "Titulo": "Nigromante",
+      "Descripcion": "Referencia de reposo · no confundir con el jefe Nigromante maldito. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A lean necromancer under a charcoal hood with a small ivory skull mask, moss-green sash and a short bone wand, no crown. Three-quarter front view facing right, head and both boots visible, centered with generous margins, plain solid white background. Pose: relaxed guard, hunched shoulders and bone wand lowered.",
+      "Movimiento": {
+        "attack": ["Draw the bone wand across the ribs with a bent elbow.", "Snap the wand forward at waist height while keeping the shoulders hunched."],
+        "cast": ["Bend toward the ground and point the wand down near the front boot.", "Raise the free hand from the ground to shoulder level with clawed fingers; keep the wand held low."],
+        "buff": ["Fold the free forearm inward against the ribs and bow the hood.", "Lift the hooded chin and spread both elbows, wand angled down beside the body."]
+      }
+    },
+    {
+      "ID": "dwarf_idle_01",
+      "Titulo": "Enano artillero",
+      "Descripcion": "Referencia de reposo · silueta baja y fusil ancho. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A short broad dwarf gunner, copper forked beard, amber goggles, dark leather coat, heavy boots and one chunky brass fantasy rifle. Three-quarter front view facing right, head and both boots visible, centered with generous margins, plain solid white background. Pose: relaxed guard, rifle held low diagonally.",
+      "Movimiento": {
+        "attack": ["Shoulder the brass rifle and aim level toward the right.", "Keep the stock at the shoulder and rock back slightly as the barrel kicks upward."],
+        "cast": ["Brace the feet wide and kneel slightly to prepare a heavy rifle burst.", "Lean hard into the shot with the barrel directed diagonally up, elbows locked."],
+        "buff": ["Lower the rifle in one hand and bring the other hand to the amber goggles.", "Push the goggles firmly into place and stand square with the rifle pointed safely down."]
+      }
+    },
+    {
+      "ID": "barbarian_idle_01",
+      "Titulo": "Orco guerrero",
+      "Descripcion": "Referencia de reposo · ID jugable barbarian. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A wide green orc warrior with two small ivory tusks, red-brick shoulder wraps, leather belt, heavy boots and one broad single-bladed throwing axe. Three-quarter front view facing right, head and both boots visible, centered with generous margins, plain solid white background. Pose: relaxed guard, axe hanging beside the front leg.",
+      "Movimiento": {
+        "attack": ["Wind the throwing arm back with the axe over the shoulder, torso twisted away.", "Push into a forward throwing follow-through, axe still visible in the extended hand for the body frame."],
+        "cast": ["Crouch and hold the axe across the waist with knees coiled.", "Twist the hips into a low wide rotary sweep; keep the axe visible with no painted trail."],
+        "buff": ["Hunch and raise the free fist toward the sternum; keep the axe low.", "Raise the chin and roar with the free fist overhead and the axe still low."]
+      }
+    },
+    {
+      "ID": "demon_idle_01",
+      "Titulo": "Cazador demonio",
+      "Descripcion": "Referencia de reposo · forma base sin alas. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. An agile ashen demon hunter with a dark sleeveless outfit, narrow lime-green blindfold, two distinct curved glaives, no wings. Three-quarter front view facing right, head and both boots visible, centered with generous margins, plain solid white background. Pose: relaxed guard, glaives low with a gap between each blade and the body.",
+      "Movimiento": {
+        "attack": ["Cock the forward glaive behind the shoulder and keep the rear glaive low.", "Flick the forward glaive out at chest height while the other stays locked beside the hip."],
+        "cast": ["Cross the two glaives below the chin and lower the center of gravity.", "Lunge from the crouch and open both glaives away from the torso, no wing transformation."],
+        "buff": ["Lower both glaives and tuck the elbows against the ribs.", "Raise both glaives to outer shoulder height in a steady stance, without wings or aura."]
+      }
+    },
+    {
+      "ID": "priest_idle_01",
+      "Titulo": "Sacerdote",
+      "Descripcion": "Referencia de reposo · sanador marfil y oro. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A priest with an ivory robe, warm gold stole, small round halo emblem stitched on the chest and one short sun-headed scepter. Three-quarter front view facing right, head and both boots visible, centered with generous margins, plain solid white background. Pose: relaxed guard, scepter low and fingers of the free hand open.",
+      "Movimiento": {
+        "attack": ["Hold the small sun scepter close to the leading shoulder.", "Extend the scepter straight forward at mid-chest height with the free arm held low."],
+        "cast": ["Raise the scepter above the head and bend the lead knee.", "Lower the scepter diagonally in a decisive forward gesture, eyes toward the target."],
+        "buff": ["Draw the free palm to the heart and keep the scepter vertical at the hip.", "Turn the free palm upward toward allies and open the shoulders in a blessing gesture."]
+      }
+    },
+    {
+      "ID": "monk_idle_01",
+      "Titulo": "Monje panda",
+      "Descripcion": "Referencia de reposo · luchador sin armas. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A round panda martial artist with big black paw-fists, cream face, amber waist sash, dark loose trousers and cloth foot wraps, unarmed. Three-quarter front view facing right, head and both feet visible, centered with generous margins, plain solid white background. Pose: relaxed guard, both fists at ribs and knees slightly bent.",
+      "Movimiento": {
+        "attack": ["Pull the leading fist back alongside the cheek and load weight on the back foot.", "Throw a straight punch with one broad paw-fist, keeping the other fist in guard."],
+        "cast": ["Cup both open paws near the waist with elbows bent and knees low.", "Drive both open palms forward together in a broad chi push, without painted energy."],
+        "buff": ["Press both palms together at the chest in a low stance.", "Plant both feet wide with palms together held high, chin raised."]
+      }
+    },
+    {
+      "ID": "paladin_idle_01",
+      "Titulo": "Caballero dragón",
+      "Descripcion": "Referencia de reposo · forma humana, no la transformación de dragón. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A human dragon knight with gold-trimmed steel armor, amber tabard, one broad shield with a simple dragon emblem and one steel sword. Three-quarter front view facing right, head and both boots visible, centered with generous margins, plain solid white background. Pose: relaxed guard, shield slightly forward and sword pointing down.",
+      "Movimiento": {
+        "attack": ["Raise the sword beside the helmet while keeping the shield close to the chest.", "Slash the sword forward and down past the shield with the lead boot planted."],
+        "cast": ["Lower the shield sideways and pull the helmet back in preparation for a breath attack.", "Lean the helmet and chest forward in a breath attack, shield pulled back and no painted flames."],
+        "buff": ["Plant the shield edge near the front boot and lower the sword.", "Raise the shield at a high protective angle while keeping the sword vertical at the side."]
+      }
+    },
+    {
+      "ID": "troll_idle_01",
+      "Titulo": "Cazador troll",
+      "Descripcion": "Referencia de reposo · lanza y plumas cálidas, distinto del Chamán. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A lean jungle troll hunter with russet feather crest, ochre wraps, long pointed ears and one narrow wooden spear with a flint tip, no totem. Three-quarter front view facing right, head and both feet visible, centered with generous margins, plain solid white background. Pose: relaxed guard, slightly hunched with spear low and angled backward.",
+      "Movimiento": {
+        "attack": ["Draw the spear back over the rear shoulder with a narrow throwing stance.", "Drive the spear arm forward at head height, spear visible in the hand at release."],
+        "cast": ["Crouch with the spear held back, free hand hovering above the ground.", "Reach the free hand toward the floor to set a trap, keeping the spear behind the silhouette."],
+        "buff": ["Touch the feather crest with the free hand, spear held vertical.", "Stand taller and raise a closed free fist beside the crest, spear low."]
+      }
+    },
+    {
+      "ID": "werewolf_idle_01",
+      "Titulo": "Hombre lobo",
+      "Descripcion": "Referencia de reposo · forma bípeda base. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A bipedal werewolf with gray-blue fur, long angular muzzle, broad clawed hands, torn muted burgundy waist wrap and no weapon. Three-quarter front view facing right, head and both clawed feet visible, centered with generous margins, plain solid white background. Pose: relaxed low guard, elbows bent and one foot slightly ahead.",
+      "Movimiento": {
+        "attack": ["Crouch with the leading claw cocked up behind the shoulder.", "Rake the leading claws forward and down in a full swipe, free claw held back."],
+        "cast": ["Drop low with both clawed hands extended back and the muzzle toward the target.", "Lunge low into a predatory pounce, arms forward and head extended, no transformation."],
+        "buff": ["Curl the shoulders inward with snout lowered and both claws near the chest.", "Throw the head back in a howl, claws spread low and feet planted."]
+      }
+    },
+    {
+      "ID": "druid_idle_01",
+      "Titulo": "Tauren druida",
+      "Descripcion": "Referencia de reposo del Druida publicado: forma taurina. La pantera de sombra, la forma de oso y su transición conservan sus sprites actuales. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A broad brown-furred bipedal bull druid with curved ivory horns, leafy green brow, short feather mantle, muted red and turquoise beads, tan leather wraps and hooves. Carries one crooked forked branch staff holding a lime-green stone, without glow. Three-quarter front view facing right, horns and both hooves visible, centered with generous margins, plain solid white background. Pose: relaxed guard, branch staff planted and the free hand relaxed.",
+      "Movimiento": {
+        "attack": ["Tilt the branch staff back past the horn and brace the rear hoof.", "Point the staff tip forward at chest height with the front hoof planted."],
+        "cast": ["Wind up for a shadow-panther summon: lean forward and lower the open free hand beside the front hoof.", "Finish the summon gesture by sweeping the free hand up while keeping the staff grounded. Show only the bull druid; no panther, bear or magic effects in the body frame."],
+        "buff": ["Brace the staff across the chest and tuck the head between the shoulders.", "Set the staff upright and square the shoulders, chin forward in a firm barkskin stance."]
+      }
+    },
+    {
+      "ID": "devourer_idle_01",
+      "Titulo": "Bestia abisal",
+      "Descripcion": "Referencia de reposo · bestia pesada de hocico bajo y lomo ocre. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A broad hunched bipedal abyssal beast with a low reptilian muzzle, large ochre dorsal plates, slate-blue belly, two oversized clawed arms, thick legs and short wrist chains. Three-quarter front view facing right, dorsal plates, muzzle and both feet visible, centered with generous margins, plain solid white background. Pose: low neutral guard with both feet planted and heavy arms hanging near the knees.",
+      "Movimiento": {
+        "walk": ["Take a heavy low stride with the near foot leading and the opposite arm swinging forward.", "Alternate the gait, far foot leading and near arm swinging forward; body remains hunched."],
+        "hurt": ["Recoil through the shoulder plates and pull the muzzle back with both feet braced.", "Lower the muzzle and bend the knees to recover the low guard."],
+        "attack": ["Raise the near claw beside the muzzle and keep the far arm low.", "Sweep the near claw across the ground in front of the muzzle, both feet planted."],
+        "cast": ["Rock back on both feet and raise both massive arms for a ground slam.", "Crouch and plant both fists hard at once, muzzle above them; no painted shock wave."],
+        "buff": ["Crouch low with the head between the shoulders and back plates compressed.", "Arch the armored back and flare the shoulders in a defiant roar, feet planted."]
+      }
+    },
+    {
+      "ID": "shaman_idle_01",
+      "Titulo": "Chamán de la tormenta",
+      "Descripcion": "Referencia de reposo · héroe turquesa, no la versión de jefe. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A troll storm shaman with teal shoulder cloth, dark wrapped limbs, a simple angular carved totem staff with one turquoise accent, no feather crest and no spear. Three-quarter front view facing right, head and both feet visible, centered with generous margins, plain solid white background. Pose: relaxed guard, totem staff upright at the side.",
+      "Movimiento": {
+        "attack": ["Draw the free hand back beside the upright totem staff.", "Push two fingers forward at chest height, keeping the totem vertical."],
+        "cast": ["Raise the staff diagonally over the shoulder, free hand pointing upward.", "Pull the staff down across the body and point the free palm toward the target, no visible lightning."],
+        "buff": ["Stand over the totem staff with knees bent and free hand folded near the chest.", "Plant the staff firmly and raise the free palm toward the sky, standing tall."]
+      }
+    },
+    {
+      "ID": "assassin_idle_01",
+      "Titulo": "Asesino",
+      "Descripcion": "Referencia de reposo · capucha carmesí y dos dagas cortas. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A narrow masked assassin in a dark crimson hood and charcoal fitted leather, burgundy sash and two short silver daggers. Three-quarter front view facing right, head and both boots visible, centered with generous margins, plain solid white background. Pose: low relaxed guard, both daggers held low and away from the legs.",
+      "Movimiento": {
+        "attack": ["Pull one dagger close to the ribs in a tight low stance.", "Lunge and extend the leading dagger straight forward, second dagger held back at the hip."],
+        "cast": ["Cross both daggers near the waist, elbows tucked and body coiled.", "Open both arms into a wide crossing slash follow-through, blades still visible, no painted trail."],
+        "buff": ["Lower both daggers and bring the hooded chin toward the chest.", "Hunch into a small stealth stance with both daggers tucked behind the hips, fully opaque."]
+      }
+    },
+    {
+      "ID": "alchemist_idle_01",
+      "Titulo": "Alquimista",
+      "Descripcion": "Referencia de reposo · ogro con frascos y verde ácido. Sprite final: 96 × 96.",
+      "Prompt": "Single full-body 16-bit pixel art game sprite, chunky pixel clusters, dark plum outline, flat limited colors, upper-left lighting. A wide ochre-skinned ogre alchemist with thick forearms, leather harness, green acid flask in one hand and a small amber flask clipped to the belt. Three-quarter front view facing right, head and both boots visible, centered with generous margins, plain solid white background. Pose: relaxed guard, green flask held low with the other hand open.",
+      "Movimiento": {
+        "attack": ["Bring the green flask back above the shoulder with elbow bent.", "Extend the throwing arm toward the target, flask still visible in the fingers at release."],
+        "cast": ["Bend forward and hold the green flask at waist height near the amber belt flask.", "Tip the green flask toward the ground with the other hand braced against the thigh, no visible liquid."],
+        "buff": ["Unclip the small amber flask and hold it near the chest while the green flask stays low.", "Raise the amber flask toward the lips in a clear drinking gesture, green flask still at the hip."]
+      }
+    }
+  ]
+}

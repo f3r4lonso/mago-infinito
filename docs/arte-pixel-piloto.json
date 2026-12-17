@@ -1,0 +1,37 @@
+[
+  {
+    "ID": "hero-mage-idle-01",
+    "Titulo": "Mago Infinito · Mago · referencia de reposo",
+    "Descripcion": "Héroe piloto. Conservar sombrero violeta con luna, barba blanca y bastón turquesa entre poses. Salida de juego: 96 × 96.",
+    "Prompt": "One full-body game sprite, original dark fantasy tower defense, readable 16-bit pixel art, large intentional pixel clusters, big head, blocky silhouette, crisp dark plum one-pixel style outline, limited palette, flat shadows and warm upper-left light. A stout kindly elderly wizard, crooked violet hat with a small gold crescent, white beard, plum robe and teal clasp, a single wooden staff with one turquoise orb. Three-quarter front view, facing right, ready idle stance, staff planted, both boots visible, centered with generous margins, plain solid white background, no ground shadow.",
+    "PromptNegativo": "photorealistic, painting, 3d render, blur, anti-aliasing, gradients, tiny texture, busy embroidery, cropped, duplicate weapon, extra limbs, multiple characters, sprite sheet, turnaround, text, logo, watermark, aura, projectile, scenery, floor, ground shadow"
+  },
+  {
+    "ID": "foe-skel-walk-01",
+    "Titulo": "Mago Infinito · Esqueleto · referencia de caminar",
+    "Descripcion": "Criatura piloto. Mantener cráneo marfil y escudo redondo quebrado como marcas de silueta. Salida de juego: 64 × 64.",
+    "Prompt": "One full-body game sprite, original dark fantasy tower defense, readable 16-bit pixel art, large intentional pixel clusters, crisp dark plum one-pixel style outline, limited palette, flat shadows and warm upper-left light. A squat skeleton foot soldier with oversized ivory skull, deep dark eye sockets, short rusty sword and a cracked small round shield. Three-quarter front view facing right, right foot forward and left foot back, both feet visible, clear gap between sword and ribs, centered with generous margins, plain solid white background, no ground shadow.",
+    "PromptNegativo": "photorealistic, painting, 3d render, blur, anti-aliasing, gradients, tiny texture, cropped, duplicate weapon, extra limbs, multiple characters, sprite sheet, turnaround, text, logo, watermark, aura, projectile, scenery, floor, ground shadow"
+  },
+  {
+    "ID": "secondary-golem-idle-01",
+    "Titulo": "Mago Infinito · Gólem coronado · referencia de reposo",
+    "Descripcion": "Variante de jefe secundario del Gólem. Diferenciarlo con hombros asimétricos, brasas y una formación rocosa en la frente. La corona existente se dibuja en el juego. Salida: 128 × 128.",
+    "Prompt": "One full-body game sprite, original dark fantasy tower defense, readable 16-bit pixel art, large intentional pixel clusters, crisp dark plum outline, limited palette, flat shadows and warm upper-left light. Crownless hulking stone golem commander, huge blocky fists, asymmetrical basalt shoulders, jagged stone brow, a single dull ember-orange seam across the chest, two massive distinct stone feet. Three-quarter front view facing right, braced idle stance, full silhouette with generous margins, plain solid white background, no ground shadow.",
+    "PromptNegativo": "photorealistic, painting, 3d render, blur, anti-aliasing, gradients, tiny texture, gold crown, cropped, extra limbs, multiple characters, sprite sheet, turnaround, text, logo, watermark, aura, projectile, scenery, floor, ground shadow"
+  },
+  {
+    "ID": "main-necro_boss-idle-01",
+    "Titulo": "Mago Infinito · Nigromante maldito · referencia de reposo",
+    "Descripcion": "Jefe principal piloto. Distinguir del héroe Nigromante mediante la corona de costillas, la máscara rota, el volumen de la capa y el acento violeta. Salida: 160 × 160.",
+    "Prompt": "One full-body boss sprite, original dark fantasy tower defense, readable 16-bit pixel art, large intentional pixel clusters, crisp dark plum outline, limited palette, flat shadows and warm upper-left light. Towering cursed necromancer with a rib-bone crown, cracked ivory faceplate, wide black-plum cloak and an angular staff with one dull amethyst crystal, no magic effects. Three-quarter front view facing right, upright threatening idle, both boots visible, staff separate from the body silhouette, centered with generous margins, plain solid white background, no ground shadow.",
+    "PromptNegativo": "photorealistic, painting, 3d render, blur, anti-aliasing, gradients, tiny texture, cropped, extra limbs, skeleton minions, multiple characters, sprite sheet, turnaround, text, logo, watermark, aura, projectile, scenery, floor, ground shadow"
+  },
+  {
+    "ID": "super-rey_demonio-phase2-concept",
+    "Titulo": "Mago Infinito · Rey demonio fase II · concepto",
+    "Descripcion": "Exploración para un superboss futuro, no es un personaje nuevo integrado. Diferenciar la segunda fase por silueta y armadura, no solo por brillo. Salida propuesta: 192 × 192.",
+    "Prompt": "One full-body final encounter boss sprite, original dark fantasy tower defense, readable 16-bit pixel art, large intentional pixel clusters, crisp near-black plum outline, limited palette, flat shadows and warm upper-left light. Demon king in a second phase, a broken crown trapped between sweeping obsidian horns, split black plate armor revealing ember-red seams, a massive chipped cleaver held low, two torn angular wings folded into a readable silhouette. Three-quarter front view facing right, both feet visible, generous margins for horns and wings, plain solid white background, no ground shadow.",
+    "PromptNegativo": "photorealistic, painting, 3d render, blur, anti-aliasing, gradients, tiny texture, cropped, duplicate weapon, extra limbs, multiple characters, sprite sheet, turnaround, text, logo, watermark, aura, projectile, scenery, floor, ground shadow"
+  }
+]
